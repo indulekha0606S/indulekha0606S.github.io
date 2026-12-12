@@ -37,98 +37,91 @@ body {
   -webkit-user-drag: none;
 }
 
-/* ==================== INTERACTIVE OVERLAY BUTTONS ==================== */
+/* ==================== BADGE HOTSPOTS (WINNER / COURSERA / ANTHROPIC) ==================== */
+.badge-hotspot {
+  position: absolute;
+  border-radius: 999px;
+  cursor: pointer;
+  z-index: 6;
+  transition: box-shadow 0.2s ease, transform 0.2s ease, background-color 0.2s ease;
+}
+
+.badge-hotspot:hover,
+.badge-hotspot:focus-visible {
+  background-color: rgba(255, 255, 255, 0.14);
+  box-shadow: 0 0 0 3px rgba(17, 17, 17, 0.45);
+  transform: scale(1.06);
+  outline: none;
+}
+
+/* Page 7: Winner pill */
+.hotspot-winner {
+  left: 82.6%;
+  top: 34.8%;
+  width: 7.5%;
+  height: 5.8%;
+}
+
+/* Page 8: Coursera & Anthropic pills */
+.hotspot-coursera {
+  left: 83.6%;
+  top: 28.9%;
+  width: 6.9%;
+  height: 4.1%;
+}
+
+.hotspot-anthropic-1 {
+  left: 83.3%;
+  top: 53.1%;
+  width: 7.3%;
+  height: 4.1%;
+}
+
+.hotspot-anthropic-2 {
+  left: 83.3%;
+  top: 77.5%;
+  width: 7.3%;
+  height: 4.1%;
+}
+
+/* ==================== BLACK FOOTER BAR WITH CONTACT LINKS ==================== */
+.connect-footer-bar {
+  width: 100%;
+  background-color: #0d0d0d;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  padding: clamp(28px, 3.5vw, 56px) 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(12px, 1.6vw, 24px);
+}
+
 .overlay-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   font-family: inherit;
-  font-weight: 800;
-  font-size: clamp(0.95rem, 1.75vw, 2.2rem);
-  line-height: 1.15;
+  font-weight: 700;
+  line-height: 1.2;
   letter-spacing: -0.02em;
   text-decoration: none;
   border-radius: 999px;
-  padding: clamp(10px, 1.1vw, 20px) clamp(22px, 2.4vw, 46px);
-  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
   cursor: pointer;
-  z-index: 6;
   white-space: nowrap;
 }
 
-.overlay-btn-dark {
-  background: #111111;
-  color: #ffffff;
-  border: 2.5px solid #111111;
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
-}
-
-.overlay-btn-dark:hover {
-  background: #ffffff;
-  color: #111111;
-  transform: translateY(-3px);
-}
-
 .overlay-btn-light {
-  background: rgba(13, 13, 13, 0.88);
+  background: #0d0d0d;
   color: #ffffff;
-  border: 2.5px solid #ffffff;
-  font-size: clamp(1rem, 1.85vw, 2.3rem);
-  padding: clamp(12px, 1.2vw, 22px) clamp(26px, 2.7vw, 50px);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
-  backdrop-filter: blur(8px);
+  border: 2px solid #ffffff;
+  font-size: clamp(0.9rem, 1.3vw, 1.25rem);
+  padding: clamp(10px, 1vw, 16px) clamp(22px, 2.2vw, 38px);
 }
 
 .overlay-btn-light:hover {
   background: #ffffff;
   color: #0d0d0d;
-  transform: translateY(-3px);
-}
-
-/* Page 7: Projects GitHub Button (aligned inside bottom-right of ChandaLGX card) */
-.project-github-btn {
-  position: absolute;
-  right: 9.8%;
-  bottom: 34.4%;
-}
-
-/* Page 8: Certifications Verify Buttons (flush right under Coursera / Anthropic badges) */
-.cert-btn {
-  position: absolute;
-  right: 9.3%;
-}
-
-.cert-btn-1 { top: 34.5%; }
-.cert-btn-2 { top: 58.5%; }
-.cert-btn-3 { top: 82.8%; }
-
-/* Page 9: Bottom Contact Links Below Signature */
-.connect-links-bar {
-  position: absolute;
-  left: 50%;
-  bottom: 7.5%;
-  transform: translateX(-50%);
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: clamp(12px, 1.6vw, 26px);
-  width: 94%;
-  z-index: 6;
-}
-
-@media (max-width: 768px) {
-  .overlay-btn {
-    font-size: 0.7rem;
-    padding: 5px 12px;
-  }
-
-  .overlay-btn-light {
-    font-size: 0.74rem;
-    padding: 6px 14px;
-  }
-
-  .connect-links-bar {
-    bottom: 4.5%;
-    gap: 8px;
-  }
+  transform: translateY(-2px);
 }
