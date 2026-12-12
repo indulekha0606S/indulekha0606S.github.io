@@ -44,12 +44,12 @@ body {
   justify-content: center;
   font-family: inherit;
   font-weight: 700;
-  font-size: clamp(0.68rem, 1.05vw, 1rem);
+  font-size: clamp(0.82rem, 1.25vw, 1.18rem);
   line-height: 1.2;
   letter-spacing: -0.02em;
   text-decoration: none;
   border-radius: 999px;
-  padding: clamp(6px, 0.65vw, 11px) clamp(14px, 1.4vw, 24px);
+  padding: clamp(9px, 0.85vw, 15px) clamp(18px, 1.8vw, 32px);
   transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
   cursor: pointer;
   z-index: 6;
@@ -59,8 +59,8 @@ body {
 .overlay-btn-dark {
   background: #111111;
   color: #ffffff;
-  border: 1.5px solid #111111;
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+  border: 2px solid #111111;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
 }
 
 .overlay-btn-dark:hover {
@@ -70,33 +70,36 @@ body {
 }
 
 .overlay-btn-light {
-  background: rgba(13, 13, 13, 0.72);
-  color: #f5f5f5;
-  border: 1.5px solid #f5f5f5;
-  backdrop-filter: blur(6px);
+  background: rgba(13, 13, 13, 0.86);
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  font-size: clamp(0.9rem, 1.3vw, 1.24rem);
+  padding: clamp(10px, 0.95vw, 16px) clamp(22px, 2vw, 36px);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(8px);
 }
 
 .overlay-btn-light:hover {
-  background: #f5f5f5;
+  background: #ffffff;
   color: #0d0d0d;
   transform: translateY(-2px);
 }
 
-/* Page 7: Projects GitHub Button */
+/* Page 7: Projects GitHub Button (aligned inside bottom-right of ChandaLGX card) */
 .project-github-btn {
   position: absolute;
-  right: 8.6%;
-  bottom: 33.8%;
+  right: 9.8%;
+  bottom: 34.8%;
 }
 
-/* Page 8: Certifications Verify Buttons */
+/* Page 8: Certifications Verify Buttons (flush right under Coursera / Anthropic badges) */
 .cert-btn {
   position: absolute;
-  right: 9.2%;
+  right: 9.3%;
 }
 
-.cert-btn-1 { top: 35.8%; }
-.cert-btn-2 { top: 59.8%; }
+.cert-btn-1 { top: 35.5%; }
+.cert-btn-2 { top: 59.5%; }
 .cert-btn-3 { top: 83.8%; }
 
 /* Page 9: Bottom Contact Links Below Signature */
@@ -108,19 +111,24 @@ body {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: clamp(8px, 1.1vw, 16px);
-  width: 90%;
+  gap: clamp(10px, 1.4vw, 22px);
+  width: 92%;
   z-index: 6;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 768px) {
   .overlay-btn {
-    font-size: 0.62rem;
-    padding: 4px 10px;
+    font-size: 0.7rem;
+    padding: 5px 12px;
+  }
+
+  .overlay-btn-light {
+    font-size: 0.74rem;
+    padding: 6px 14px;
   }
 
   .connect-links-bar {
-    bottom: 4%;
-    gap: 6px;
+    bottom: 4.5%;
+    gap: 8px;
   }
 }
