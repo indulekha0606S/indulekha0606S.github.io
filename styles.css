@@ -37,49 +37,6 @@ body {
   -webkit-user-drag: none;
 }
 
-/* ==================== ANIMATED EXISTING STICKERS ==================== */
-@keyframes floatBob {
-  0%, 100% { transform: translateY(0px) rotate(0deg); }
-  50% { transform: translateY(-10px) rotate(3deg); }
-}
-
-@keyframes floatSlow {
-  0%, 100% { transform: translateY(0px) rotate(-2deg); }
-  50% { transform: translateY(-12px) rotate(2deg); }
-}
-
-@keyframes swayTilt {
-  0%, 100% { transform: rotate(-5deg) translateY(0px); }
-  50% { transform: rotate(5deg) translateY(-6px); }
-}
-
-@keyframes pendulumSwing {
-  0%, 100% { transform: rotate(-6deg); }
-  50% { transform: rotate(6deg); }
-}
-
-.existing-sticker {
-  position: absolute;
-  pointer-events: none;
-  z-index: 4;
-  object-fit: contain;
-}
-
-.anim-bob { animation: floatBob 3.6s ease-in-out infinite; }
-.anim-float-slow { animation: floatSlow 5s ease-in-out infinite; }
-.anim-sway { animation: swayTilt 4s ease-in-out infinite; }
-.anim-pendulum { transform-origin: top center; animation: pendulumSwing 3.8s ease-in-out infinite; }
-
-.sticker-p2-sparkle { left: 0.5%; top: 85.5%; width: 6.7%; height: 14%; }
-.sticker-p5-cats { left: 75.8%; top: 3.5%; width: 17%; height: 25%; }
-.sticker-p5-star { left: 0.2%; top: 71.5%; width: 19.6%; height: 28.3%; }
-.sticker-p6-safetypin { left: 80.5%; top: 3.2%; width: 15.3%; height: 23.3%; }
-.sticker-p6-keychain { left: 1.2%; top: 69.5%; width: 11.3%; height: 27%; }
-.sticker-p7-vinyl { left: 61.5%; top: 0%; width: 29.3%; height: 28.2%; }
-.sticker-p8-guitar { left: 78.5%; top: 1%; width: 20.3%; height: 36.5%; }
-.sticker-p9-vinyl { left: 0%; top: 7.5%; width: 18.8%; height: 59%; }
-.sticker-p9-keychain { left: 79.2%; top: 7.5%; width: 13.3%; height: 38%; }
-
 /* ==================== BADGE HOTSPOTS (WINNER / COURSERA / ANTHROPIC) ==================== */
 .badge-hotspot {
   position: absolute;
